@@ -1,125 +1,18 @@
-Workshop 2: CSS Fundamentals
+Overview
+	
 
-In this workshop, you will learn the basics of CSS, the language used to style HTML elements.
-Getting Started
+Student creates a website of his/her own (minimum four pages/topics) and publishes it.
+Assignment
+	
 
-Before you begin, follow these steps to set up your workspace:
+    Create a website with a topic and theme of your choice. Use html and css properties as versatile as possible. The website should also work with mobile devices. Make the website visually impressive. Name the homepage index.html.)
 
-    Copy your index.html file from Workshop 1 (WS01 folder) into this workshop's folder (WS02).
-    You will apply CSS styling techniques to this HTML file throughout the tasks below.
-    Make sure you have the HTML structure from Workshop 1, including the table and form elements.
+    Make sure that users are able to navigate to every page in site and it's easy to use / clear.
 
-Note: All the CSS fundamentals you learn in this workshop will be applied to your copied index.html file.
-Task 1: Exercise Inline, Internal, and External CSS
+    Validate your HTML and CSS code using  https://validator.w3.org/Links to an external site. and https://jigsaw.w3.org/css- validator/validator.html.enLinks to an external site. HTMLHint and StyleLint (and fix if needed))
 
-Practice using inline, internal, and external CSS to style your HTML page. Follow these steps:
+    Create and return a short project report (report templateLinks to an external site.)) - See detailed instructions below (Submission). 
 
-    **Inline CSS**: Add a style attribute directly to an HTML element. Example:
+Do not copy code directly from others, the internet, or other sources. You may of course apply what you have learned elsewhere, but write the code in your own way so that you can explain it if needed.
 
-    <h1 style="color: red;">This is a heading</h1>
-
-    **Internal CSS**: Add a <style> block inside the <head> section of your HTML file. Example:
-
-    <style>
-        h1 {
-          color: green;
-        }
-        </style>
-
-    **External CSS**: Link an external CSS file to your HTML file using the ` ` tag. Example:
-
-    <link rel="stylesheet" href="styles.css">
-
-Task 2: Style Text and Background
-
-Change the color of the text, add a background color to your HTML page, and adjust the font size of the text. Use the following examples:
-
-p {
-      color: blue;
-    }
-    
-    body {
-      background-color: lightgray;
-    }
-    
-    h1 {
-      font-size: 2em;
-    }
-
-Task 3: Add Padding and Margin
-
-Add padding and margin to elements in your HTML page using the padding and margin properties.
-
-Step 1: If you don't already have a <div> element in your HTML file, add one with some content inside. Example:
-
-<div class="content-box">
-  <h3>Sample Heading</h3>
-  <p>This is a sample paragraph inside a div element.</p>
-</div>
-
-Step 2: Apply padding and margin to the <div> element using CSS. Example:
-
-.content-box {
-  padding: 20px;
-  margin: 10px;
-  background-color: #f0f0f0;
-  border: 1px solid #ccc;
-}
-
-Experiment with different values for padding and margin to see how they affect the spacing around and inside the element.
-Task 4: Format the Table and Form
-
-Format the table and form you created in the previous workshop using CSS. Add styles to make them visually appealing. Example:
-
-table {
-      width: 100%;
-      border-collapse: collapse;
-    }
-    
-    th, td {
-      border: 1px solid #ddd;
-      padding: 8px;
-      text-align: left;
-    }
-    
-    th {
-      background-color: #f2f2f2;
-    }
-    
-    form {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    
-    label {
-      font-weight: bold;
-    }
-    
-    input[type="text"], input[type="email"] {
-      padding: 8px;
-      border: 1px solid #ddd;
-      border-radius: 4px;
-    }
-    
-    input[type="submit"] {
-      background-color: #4CAF50;
-      color: white;
-      padding: 10px;
-      border: none;
-      border-radius: 4px;
-      cursor: pointer;
-    }
-    
-    input[type="submit"]:hover {
-      background-color: #45a049;
-    }
-
-Task 5: Validate Your CSS Code
-
-Validate your CSS code using the W3C Web Validator extension in Visual Studio Code. Follow these steps:
-
-    Install the W3C Web Validator extension in Visual Studio Code.
-    Open your CSS file in Visual Studio Code.
-    Use the W3C Validator extension to validate your code.
-    Fix any errors or warnings that are reported.
+Clearly indicate any external sources you have used (e.g., tutorials) in your assignment submission, following Laurea’s referencing guidelines.
